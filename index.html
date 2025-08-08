@@ -1,0 +1,455 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link href="./output.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/daisyui@5" rel="stylesheet" type="text/css" />
+<script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Clicker+Script&family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Open+Sans:ital,wght@0,300..800;1,300..800&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+<style>
+  *{
+    font-family:"Playfair Display";
+    
+  }
+  .click{
+    font-family: "Clicker Script";
+  }
+  .btn-p{
+    width: 134px;
+height: 48px;
+flex-shrink: 0;
+border-radius: 24px;
+
+box-shadow: 0px 6px 12px 0px rgba(249, 192, 106, 0.22);
+  }
+</style>
+</head>
+<body>
+  <header class="bg-cover bg-no-repeat h-screen " style="background-image: url(images/coffee_image.png);">
+    
+  <div class="navbar text-white shadow-sm sticky top-0 backdrop-blur-[10px] ">
+  <div class="navbar-start">
+    <div class="dropdown">
+      <div tabindex="0" role="button" class="btn btn-ghost lg:hidden">
+        <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor"> <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h8m-8 6h16" /> </svg>
+      </div>
+      <ul
+        tabindex="0"
+        class="menu menu-sm dropdown-content text-white rounded-box z-1 mt-3 w-52 p-2 shadow">
+        <li><a class="hover:bg-[#F9C06A]">Home</a></li>
+        
+        <li><a class="hover:bg-[#F9C06A]">Menu</a></li>
+        <li><a class="hover:bg-[#F9C06A]">About us</a></li>
+        <li><a class="hover:bg-[#F9C06A]">Contact us</a></li>
+      </ul>
+    </div>
+    <a class="btn btn-ghost text-xl">BeanScene</a>
+  </div>
+  <div class="navbar-center hidden lg:flex">
+    <ul class="menu menu-horizontal px-1">
+      <li><a class="hover:bg-[#F9C06A]">Home</a></li>
+      
+      <li><a class="hover:bg-[#F9C06A]">Menu</a></li>
+      <li><a class="hover:bg-[#F9C06A]">Contact us</a></li>
+      <li><a class="hover:bg-[#F9C06A]">About us</a></li>
+    </ul>
+  </div>
+  <div class="navbar-end">
+    <ul class="menu menu-horizontal px-1 ">
+      <li><a class="hover:bg-[#F9C06A]">Sign in</a></li>
+      
+      <li><a class="hover:bg-[#F9C06A]">Sign up</a></li>
+      
+    </ul>
+  </div>
+</div>
+
+<div  class=" mt-[90px] ml-[20px] md:ml-[96px] md:mt-[120px] lg:ml-[200px] text-white"> 
+
+<p class="text-[24px] ">We’ve got your morning covered with </p>
+<h3 class="click text-[10rem] md:text-[12rem] lg:text-[14rem]">Coffee</h3>
+<p class=" max-w-[50vh] text-[20px] ">It is best to start your day with a cup of coffee. Discover the
+  best flavours coffee you will ever have. We provide the best
+  for our customers.</p>
+<button class="btn-p text-black bg-[#F9C06A]  mt-5 hover:bg-[#A07B71]  transition ease-out duration-500 hover:scale-125 ">Order Now</button>
+
+</div>
+
+</header>
+<main>
+  
+<!-- -----------------------------Coffee-------------  -->
+  <section>
+
+    <div class="hero  min-h-screen">
+      <div class="hero-content flex-col  lg:gap-30  lg:flex-row-reverse ">
+        <img
+          src="images/tinywow_change_bg_photo_77541978.png"
+          class="max-w-full rounded-lg " />
+        <div class="text-center md:text-left">
+          <h1 class=" text-3xl  font-bold text-[#603809] md:text-5xl">Discover the best coffee</h1>
+          <p class="py-6 text-lg font-[400] max-w-[585px] lg:text-xl">
+            Bean Scene is a coffee shop that provides you with quality coffee that helps boost your productivity and helps build your mood. Having a cup of coffee is good, but having a cup of real coffee is greater. There is no doubt that you will enjoy this coffee more than others you have ever tasted.
+          </p>
+          <button class="btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-500 hover:scale-125">Get Started</button>
+          <img class=" hidden lg:block absolute left-0 object-cover" src="images/coffee_blast.png" alt="">
+        </div>
+      
+      </div>
+      
+    </div>
+    
+
+  </section>
+
+<!-- ----------------------------Menu----------------- #A07B71 #603809 -->
+<section>
+
+<h3 class="text-[54px] text-center text-[#603809] ">Enjoy a new blend of coffee style</h3>
+<p class="text-[20px] text-center text-[ #707070] font-[400]" >Explore all flavours of coffee with us. There is always a new cup worth experiencing</p>
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-3 lg:ml-[150px] md:ml-10">
+
+  <div class="card bg-[#FFF9F1] w-70  mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img 
+        src="images/cappuccino.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body ">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Cappuccino</h2>
+      <p class="text-center text-[16px] font-[400]">Coffee 50% | Milk 50%</p>
+      <h3 class="text-center text-[18px] font-[700] text-[#603809]">$8.50</h3>
+      <div class="card-actions justify-end">
+        <button class="btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto">Order Now</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+  <div class="card bg-[#FFF9F1] w-70 mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img 
+        src="images/halal.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Chai Latte</h2>
+      <p class="text-center text-[16px] font-[400]">Coffee 50% | Milk 50%</p>
+      <h3 class="text-center text-[18px] font-[700] text-[#603809]">$8.50</h3>
+      <div class="card-actions justify-end">
+        <button class="btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto">Order Now</button>
+      </div>
+    </div>
+    </div>
+  </div>
+  <div class="card bg-[#FFF9F1] w-70  mx-auto mb-10 mt-10 md:mx-0 shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img 
+        src="images/macchiato.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Macchiato</h2>
+      <p class="text-center text-[16px] font-[400]">Coffee 50% | Milk 50%</p>
+      <h3 class="text-center text-[18px] font-[700] text-[#603809]">$8.50</h3>
+      <div class="card-actions justify-end">
+        <button class="btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto">Order Now</button>
+      </div>
+    </div>
+    </div>
+  </div>
+  <div class="card bg-[#FFF9F1] w-70  mx-auto mb-10 mt-10 md:mx-0 shadow-sm hover:bg-[#FFEED8] ">
+    <figure>
+      <img  class="h-[222px]"
+        src="images/Adobe Express - file.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Cappuccino</h2>
+      <p class="text-center text-[16px] font-[400]">Coffee 50% | Milk 50%</p>
+      <h3 class="text-center text-[18px] font-[700] text-[#603809]">$8.50</h3>
+      <div class="card-actions justify-end">
+        <button class="btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto">Order Now</button>
+      </div>
+    </div>
+    </div>
+  </div>
+
+</div>
+
+
+</section>
+<img class=" hidden absolute lg:inline  right-0 scale-x-[-1] mb-3" src="images/coffee_blast.png" alt="">
+
+<!-- ---------------------------------------FEATURES-----------  -->
+
+<section class="mt-[106px]">
+
+  
+<h3 class="text-[54px] text-center  text-[#603809] font-[700] mb-3">Why are we different?</h3>
+<p class="text-[20px] text-center text-[#707070] font-[400] mb-5 ">We don’t just make your coffee, we make your day!</p>
+
+<div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 md:gap-5 lg:ml-[150px] md:ml-10 xl:ml-[170px]">
+  <div class="card bg-[#FFF9F1] max-w-[280px]  mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img class="pt-10"
+        src="images/coffee-beans-1.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body ">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Supreme Beans</h2>
+      <p class="text-center text-[16px] font-[400] pb-10">Beans that provides
+        great taste</p>
+     
+      
+    </div>
+    </div>
+  </div>
+
+  <div class="card bg-[#FFF9F1] max-w-[280px]  mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img class="pt-10"
+        src="images/badge-1.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body ">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">High Quality</h2>
+      <p class="text-center text-[16px] font-[400] pb-10">We provide the highest quality</p>
+     
+      
+    </div>
+    </div>
+  </div>
+
+  <div class="card bg-[#FFF9F1] max-w-[280px]  mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img class="pt-10"
+        src="images/coffee-cup-1.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body ">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Extraordinary</h2>
+      <p class="text-center text-[16px] font-[400] pb-10">Coffe like you have never tasted</p>
+     
+      
+    </div>
+    </div>
+  </div>
+
+  <div class="card bg-[#FFF9F1] max-w-[280px]  mx-auto mb-10 mt-10 md:mx-0  shadow-sm hover:bg-[#FFEED8]">
+    <figure>
+      <img class="pt-10"
+        src="images/best-price-1.png"
+        alt="Shoes" />
+    </figure>
+    <div >
+    <div class="card-body ">
+      <h2 class="card-title text-[#603809] font-[700] text-[22px] text-center mx-auto">Affordable Price</h2>
+      <p class="text-center text-[16px] font-[400] pb-10">Our Coffee prices are
+        easy to afford</p>
+     
+      
+    </div>
+    </div>
+  </div>
+
+</div>
+
+<p class="text-[#707070] text-[20px] font-[400] text-center">Great ideas start with great coffee.Let's help you achieve that</p>
+<h3 class="text-[#603809] text-[30px] font-[700] text-center mt-1 mb-6">Get started today! </h3>
+<button class="block btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto">Join us </button>
+
+</section>
+
+<!-- ----------------------------------Advertisement----------------- -->
+<section class=" mt-[82px] relative bg-cover bg-no-repeat min-h-screen md:min-h-[574px] h-auto bg-[url('images/coffee_bg.png')]" >
+
+  <div class="absolute inset-0 bg-[rgba(96,55,9,0.8)]">
+
+  <img class="absolute bottom-0 right-0 z-10" src="images/coffee_bean.png" alt="">
+
+ <!-- ---------  -->
+ <div class="relative flex flex-col md:flex-row md:justify-around text-center md:text-left items-center pt-5 md:pt-14">
+<div>
+  <p class="block mx-auto md:mx-0 text-white text-[34px] md:text-[54px] font-[700] max-w-3/4 leading-tight">Get a chance to have an
+    Amazing morning</p>
+  <p class="block mx-auto md:mx-0 text-white text-[16px] font-[400] py-[22px] max-w-1/2 leading-tight">We are giving you are one time opportunity to
+    experience a better life with coffee.</p>
+  <button class="btn btn-p bg-[#F9C06A] hover:bg-[#A07B71] transition ease-out duration-300 hover:scale-125 mx-auto ">Order Now</button>
+</div> 
+
+<div class="relative ">
+  <img class="block z-20  relative w-3/4 mx-auto md:mx-0 md:w-full " src="images/c-cup.png " alt="">
+</div>
+ </div>
+  </div>
+
+</section>
+<img class=" hidden absolute lg:inline  right-0 scale-x-[-1] mb-3" src="images/coffee_blast.png" alt="">
+<!-- ------------------------------------feeedback---------------------  -->
+<section class="mt-10 mb-[138]">
+<p class="text-[54px] text-[#603809] font-[700] text-center">Our coffee perfection feedback</p>
+<p class="text-[20px] text-[#707070] font-[400] text-center pt-3 pb-10">Our customers has amazing things to say about us</p>
+
+<!-- ---------------------- carousal----------------  -->
+<div class="flex justify-center ">
+<div class=" carousel w-1/2  pb-20 bg-[#FFF9F1]">
+  <div id="slide1" class="carousel-item relative w-full flex flex-col   ">
+    <div class="pb-10">
+      <p class=" absolute text-[220px] text-[#603809] ">“</p>
+    </div>
+  
+
+    <p class="  text-center font-[600] text-[18px] text-[#707070] lg:px-[100px] pt-[150px]  lg:pt-[130px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset.....</p>
+    <h3 class="text-[#603809] text-[32px] font-[700] text-center" >Jonny Thomas</h3>
+    <h3 class="text-[#707070] text-[20px] font-[400] text-center"> Project Manager</h3>
+    <img class="max-w-[112px] pt-10 block mx-auto rounded-lg" src="images/lee.jpg" alt="">
+    <div class="absolute left-0 right-0 bottom-0 lg:top-4/5 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide4" class="btn btn-circle  hover:bg-[#F9C06A] transition ease-out duration-300">❮</a>
+      <a href="#slide2" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❯</a>
+    </div>
+  </div>
+  <div id="slide2" class="carousel-item relative w-full flex flex-col ">
+    <div class="pb-10">
+      <p class=" absolute text-[220px] text-[#603809] ">“</p>
+    </div>
+  
+
+    <p class="  text-center font-[600] text-[18px] text-[#707070] lg:px-[100px] pt-[150px]  lg:pt-[130px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset.....</p>
+    <h3 class="text-[#603809] text-[32px] font-[700] text-center" >Jonny Thomas</h3>
+    <h3 class="text-[#707070] text-[20px] font-[400] text-center"> Project Manager</h3>
+    <img class="min-w-[112px] pt-10 block mx-auto rounded-lg h-[152px]" src="images/joseph.jpg" alt="">
+    <div class="absolute left-0 right-0 bottom-0 lg:top-4/5 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide1" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❮</a>
+      <a href="#slide3" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❯</a>
+    </div>
+  </div>
+  <div id="slide3" class="carousel-item relative w-full flex flex-col ">
+    <div class="pb-10">
+      <p class=" absolute text-[220px] text-[#603809] ">“</p>
+    </div>
+  
+
+    <p class="  text-center font-[600] text-[18px] text-[#707070] lg:px-[100px] pt-[150px]  lg:pt-[130px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset.....</p>
+    <h3 class="text-[#603809] text-[32px] font-[700] text-center" >Jonny Thomas</h3>
+    <h3 class="text-[#707070] text-[20px] font-[400] text-center"> Project Manager</h3>
+    <img class="max-w-[112px]  pt-10 block mx-auto rounded-lg" src="images/lee.jpg" alt="">
+    <div class="absolute left-0 right-0 bottom-0 lg:top-4/5 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide2" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❮</a>
+      <a href="#slide4" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❯</a>
+    </div>
+  </div>
+  <div id="slide4" class="carousel-item relative w-full flex flex-col ">
+    <div class="pb-10">
+      <p class=" absolute text-[220px] text-[#603809] ">“</p>
+    </div>
+  
+
+    <p class="  text-center font-[600] text-[18px] text-[#707070] lg:px-[100px] pt-[150px]  lg:pt-[130px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. It has survived not only five centuries, but also the leap into electronic typesetting, remaining essentially unchanged. It was popularised in the 1960s with the release of Letraset.....</p>
+    <h3 class="text-[#603809] text-[32px] font-[700] text-center" >Jonny Thomas</h3>
+    <h3 class="text-[#707070] text-[20px] font-[400] text-center"> Project Manager</h3>
+    <img class="min-w-[112px] pt-10 block mx-auto rounded-lg h-[152px]" src="images/joseph.jpg" alt="">
+    <div class="absolute left-0 right-0 bottom-0 lg:top-4/5 flex -translate-y-1/2 transform justify-between">
+      <a href="#slide3" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❮</a>
+      <a href="#slide1" class="btn btn-circle hover:bg-[#F9C06A] transition ease-out duration-300">❯</a>
+    </div>
+  </div>
+</div>
+</div>
+<div class="relative">
+  <img class="relative hidden lg:block" src="images/coffee_blast_4.png" alt="">
+</div>
+
+</section>
+
+<!-- --------------------------------------- EMAIL ----------------------- -->
+
+<section class="relative bg-[url('images/coffee-sub.png')] bg-cover bg-no-repeat min-h-screen md:min-h-[374px]  ">
+
+<div class="absolute inset-0 bg-[rgba(96,55,9,0.8)] ">
+<div class="py-[84px] text-center">
+  <p class="text-[54px] text-white text-center font-[700]">Subscribe to get the Latest News</p>
+  <p class="text-[20px] text-white font-[400] pb-5">Don’t miss out on our latest news, updates, tips and special offers</p>
+
+  <div class="join">
+    <div>
+      <label class="input validator join-item max-w-[300px] lg:w-[300px] h-12">
+        <svg class="h-[1em] opacity-50" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><g stroke-linejoin="round" stroke-linecap="round" stroke-width="2.5" fill="none" stroke="currentColor"><rect width="20" height="16" x="2" y="4" rx="2"></rect><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path></g></svg>
+        <input  class="" type="email" placeholder="mail@site.com" required/>
+      </label>
+      <div class="validator-hint hidden">Enter valid email address</div>
+    </div>
+    <button class="btn btn-neutral bg-[#F9C06A] text-black join-item h-12">Subscribe</button>
+  </div>
+</div>
+</div>
+
+ 
+
+
+</section>
+<!-- ----------------- footer ---------  -->
+<footer class=" relative bg-cover bg-no-repeat bg-[url('images/fotter_image.png')]  min-h-screen md:h-[600px] ">
+  
+<div class="absolute inset-0 bg-gradient-to-b from-[#442808] to-[#7a480e] mix-blend-multiply  ">
+</div>
+<!-- <img class="absolute -mt-55  scale-x-[-1] hidden lg:block" src="images/coffee-drink-1.png" alt="">
+<img class="absolute -mt-55 right-0 hidden lg:block " src="images/coffee-drink-1.png" alt=""> -->
+<div class=" relative flex flex-col lg:flex-row pt-[162px] justify-center text-center md:text-left gap-20 text-white">
+  <div>
+ <h3 class="font-[400] click text-[54px] block text-center lg:text-left">Bean Scene</h3>
+ <p class="block mx-auto max-w-[380px] text-[20px]">Lorem Ipsum is simply dummy text of the printing and typesetting industry. Lorem Ipsum has been the industry's standard dummy text ever since the 1500s, when an unknown printer took a galley of type and scrambled it to make a type specimen book. </p>
+ <div class="flex gap-4 mt-3 justify-center lg:justify-normal">
+  <img src="images/instagram.png" alt=""><img src="images/twitter.png" alt=""><img src="images/youtube.png" alt="">
+ </div>
+  </div>
+  <div>
+    <div class="footer sm:footer-horizontal  text-neutral-content p-10 justify-center text-center text-[18px] gap-10 items-center">
+      <nav>
+        <h6 class="footer-title text-[26px]">Services</h6>
+        <a class="link link-hover">Branding</a>
+        <a class="link link-hover">Design</a>
+        <a class="link link-hover">Marketing</a>
+        <a class="link link-hover">Advertisement</a>
+      </nav>
+      <nav>
+        <h6 class="footer-title  text-[26px]">Company</h6>
+        <a class="link link-hover">About us</a>
+        <a class="link link-hover">Contact</a>
+        <a class="link link-hover">Jobs</a>
+        <a class="link link-hover">Press kit</a>
+      </nav>
+      <nav>
+        <h6 class="footer-title text-[26px]">Legal</h6>
+        <a class="link link-hover">Terms of use</a>
+        <a class="link link-hover">Privacy policy</a>
+        <a class="link link-hover">Cookie policy</a>
+        <a class="link link-hover">Cookie policy</a>
+      </nav>
+    </div>
+  </div>
+</div>
+
+
+
+</footer>
+
+</main>
+</body>
+</html>
